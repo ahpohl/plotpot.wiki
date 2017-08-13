@@ -1,10 +1,21 @@
-Follow these steps (tested on Windows 7):
+Follow these steps (tested on Windows 10):
 
-1. Download and install [python3.6](https://www.python.org/downloads/). Select "Install for all users" in the advanced options. Do not add python to the PATH at this stage.
-1. Create a virtual python environment:
+1. Download and install Convpot, Anaconda and a virtual Python environment `plotpot-env` (see "Installing" in [README.rst](https://github.com/ahpohl/plotpot/blob/master/README.rst)).
+1. Start the Anaconda Prompt and activate the plotpot-env environment. See here to create a shortcut on the Desktop for automatic activation.
 ```
-"C:\Program Files (x86)\Python36-32\python" -m venv plotpot-env
-plotpot-env\Scripts\activate.bat
-
+activate plotpot-env 
 ```
-1. Install NumPy, SciPy and Matplotlib.
+1. Install the setuptools_scm package.
+```
+pip install setuptools_scm
+```
+1. Download and install a Windows git client such as [GitHub Desktop](https://desktop.github.com/).
+1. Clone the [Plotpot git repository](https://github.com/ahpohl/plotpot.git) and change to the plotpot directory.
+1. Install Plotpot locally for testing:
+```
+pip install -e . --upgrade
+```
+1. Create a wheel distribution in dist folder
+```
+python setup.py bdist_wheel
+```
