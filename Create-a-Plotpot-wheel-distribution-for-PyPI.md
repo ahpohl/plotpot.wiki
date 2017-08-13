@@ -5,7 +5,7 @@ Follow these steps:
 ```
 activate plotpot-env 
 ```
-3. Install the `setuptools_scm` package.
+3. Install the "setuptools_scm" package.
 ```
 pip install setuptools_scm
 ```
