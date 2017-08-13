@@ -9,7 +9,7 @@ activate plotpot-env
 ```
 pip install setuptools_scm
 ```
-4. Download and install a Windows git client such as [GitHub Desktop](https://desktop.github.com/).
+4. Download and install a Windows `git` client such as [GitHub Desktop](https://desktop.github.com/).
 5. Clone the [Plotpot git repository](https://github.com/ahpohl/plotpot.git) and change to the `plotpot` directory.
 6. Install Plotpot locally for testing.
 ```
