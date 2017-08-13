@@ -19,7 +19,7 @@ pip install -e . --upgrade
 ```
 python setup.py bdist_wheel
 ```
-8. Upload Potplot wheel to the PyPI repository.
+8. Upload the Potplot wheel to the PyPI repository.
 9. Install Potplot from PyPI.
 ```
 pip install potplot
