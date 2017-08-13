@@ -1,4 +1,4 @@
-Follow these steps (tested on Windows 10):
+Follow these steps (tested on Windows 7):
 
 1. Download and install Convpot, Anaconda and a virtual Python environment `plotpot-env` (see "Installing" in [README.rst](https://github.com/ahpohl/plotpot/blob/master/README.rst)).
 2. Start the Anaconda Prompt and activate the `plotpot-env` environment. See the [wiki](https://github.com/ahpohl/plotpot/wiki/Create-a-shortcut-to-plotpot-env) to create a shortcut on the Desktop for automatic activation.
