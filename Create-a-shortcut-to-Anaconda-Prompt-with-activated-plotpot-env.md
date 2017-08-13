@@ -15,7 +15,7 @@ Follow these instructions (tested on Windows 10):
 
 ![Properties](https://github.com/ahpohl/plotpot/blob/master/resources/New_shortcut_proprties.png)
 
-5. Click on new shortcut
+5. Click on new shortcut and type `plotpot`
 
 ![Anaconda Prompt](https://github.com/ahpohl/plotpot/blob/master/resources/Anaconda_prompt_plotpot-env.png)
 
