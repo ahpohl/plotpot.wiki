@@ -11,7 +11,7 @@ Follow these instructions (tested on Windows 10):
 
 4. Right click on plotpot-env shortcut -> properties
     1. Enter Start in `"C:\Users\Alexander Pohl"`
-    2. Enter Comment: `Anaconda Prompt`
+    2. Enter Comment `Anaconda Prompt`
 
 ![Properties](https://github.com/ahpohl/plotpot/blob/master/resources/New_shortcut_proprties.png)
 
