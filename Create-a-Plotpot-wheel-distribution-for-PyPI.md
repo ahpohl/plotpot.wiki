@@ -15,7 +15,7 @@ pip install setuptools_scm
 ```
 pip install -e . --upgrade
 ```
-1. Create a wheel distribution in dist folder.
+1. Create a wheel distribution in the `dist` folder.
 ```
 python setup.py bdist_wheel
 ```
