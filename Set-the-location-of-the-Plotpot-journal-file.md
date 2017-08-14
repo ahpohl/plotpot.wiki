@@ -1,4 +1,4 @@
-Follow these steps (tested under Windows 7):
+The location of the journal file ``plotpot-journal.dat`` can be changed by setting the environment variable ``PLOTPOT_JOURNAL`` to a new folder.
 
 1. Go to Control Panel -> System and Security -> System.
 2. Click on Advanced System Settings -> Environment variables.
