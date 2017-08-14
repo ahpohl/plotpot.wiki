@@ -1,4 +1,4 @@
-Follow these instructions (tested on Windows 10):
+Follow these instructions (tested on Windows 7):
 
 1. Right click on Desktop -> New -> Shortcut
 2. Enter Destination ``%windir%\system32\cmd.exe "/K" C:\Users\GEAPOH\AppData\Local\Continuum\Anaconda3\Scripts\activate.bat plotpot-env``
