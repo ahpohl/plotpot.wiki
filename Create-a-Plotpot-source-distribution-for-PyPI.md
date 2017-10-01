@@ -24,6 +24,8 @@ git commit -m "release to python package index"
 ```
 python setup.py sdist # make note of automatic version
 git tag -a v1.0.x -m "release to python package index"
+git config credential.helper store # optional store credentials
+git push
 git push origin v1.0.x
 ```
 8. Upload the Plotpot source to the PyPI repository.
