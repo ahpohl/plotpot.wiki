@@ -28,11 +28,22 @@ git config credential.helper store # optional store credentials
 git push
 git push origin v1.0.x
 ```
-8. Upload the Plotpot source to the PyPI repository.
+8. Create a .pypirc file in home directory
+```
+[distutils]
+index-servers =
+  pypi
+
+[pypi]
+repository=https://pypi.python.org/pypi
+username=your_username
+password=your_password
+```
+9. Upload the Plotpot source to the PyPI repository.
 ```
 python setup.py sdist upload -r pypi
 ```
-9. Install Plotpot from PyPI.
+10. Install Plotpot from PyPI.
 ```
 pip install plotpot --upgrade
 ```
