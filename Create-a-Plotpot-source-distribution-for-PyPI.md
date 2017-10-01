@@ -15,12 +15,22 @@ pip install setuptools_scm
 ```
 pip install -e . --upgrade
 ```
-7. Create a wheel distribution in the `dist` folder.
+7. Commit all changes to git repository.
 ```
-python setup.py bdist_wheel
+git add .
+git commit -m "release to python package index"
 ```
-8. Upload the Potplot wheel to the PyPI repository.
-9. Install Potplot from PyPI.
+8. Create git tag with version.
 ```
-pip install potplot
+python setup.py sdist # make note of automatic version
+git tag -a v1.0.x -m "release to python package index"
+git push origin v1.0.x
+```
+8. Upload the Plotpot source to the PyPI repository.
+```
+python setup.py sdist upload -r pypi
+```
+9. Install Plotpot from PyPI.
+```
+pip install plotpot --upgrade
 ```
