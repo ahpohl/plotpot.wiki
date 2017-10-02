@@ -42,6 +42,7 @@ password=your_password
 9. Upload the Plotpot source to the PyPI repository.
 ```
 python setup.py sdist upload -r pypi
+python setup.py bdist_wheel upload -r pypi
 ```
 10. Install Plotpot from PyPI.
 ```
