@@ -1,12 +1,3 @@
-### Install package from AUR
-
-Download and install package
-```
-yaourt -S python-plotpot
-```
-
-### Upgrade AUR package if new version available
-
 1. Download the AUR pkgbuild
 ```
 git clone https://aur.archlinux.org/python-plotpot.git
