@@ -10,7 +10,7 @@ Follow these instructions (tested on Windows 7):
 ![Name](https://github.com/ahpohl/plotpot/blob/master/resources/New_shortcut_name.png)
 
 4. Right click on plotpot-env shortcut -> properties
-    1. Enter Start in ``%USERPROFILE%\AppData\Local\Continuum\Anaconda3\envs\plotpot-env\Lib\site-packages\plotpot-sample``
+    1. Enter Start in ``%USERPROFILE%\AppData\Local\Continuum\Anaconda3\envs\plotpot-env\Lib\site-packages\plotpot-sample`` for the provided battery samples or the location of your own battery files, e.g. ``%USERPROFILE%\Documents``
     2. Enter Comment ``Plotpot Environment``
 
 ![Properties](https://github.com/ahpohl/plotpot/blob/master/resources/New_shortcut_proprties.png)
